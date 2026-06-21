@@ -1,0 +1,15 @@
+{
+    "piston": {"cobblestone": 4, "planks": 3, "iron ingot": 1, "redstone dust": 1},
+    "sticky_piston": {"piston": 1, "slimeball": 1},
+    "hopper": {"iron ingot": 5, "chest": 1},
+    "chest": {"planks": 8},
+    
+    "iron farm": {"iron block": 3, "carved pumpkin": 1, "bed": 3, "hopper": 5, "chest": 2, "water bucket": 2, "lava bucket": 1, "building blocks": 64},
+    "nether portal": {"obsidian": 10, "flint and steel": 1},
+    "starter house": {"oak log": 32, "cobblestone": 64, "glass pane": 16, "oak door": 1, "chest": 2, "crafting table": 1, "furnace": 1, "bed": 1},
+    "golden playbutton": {"gold block": 96, "smooth quartz": 64, "black concrete": 32, "glass": 12},
+    
+    "gojo": {"purple concrete": 150, "white concrete": 80, "black concrete": 200, "light blue concrete": 20, "smooth quartz": 100},
+    "naruto": {"orange concrete": 180, "yellow concrete": 120, "black concrete": 50, "blue concrete": 15, "smooth quartz": 90},
+    "goku": {"orange concrete": 200, "blue concrete": 100, "black concrete": 40, "yellow concrete": 150, "smooth quartz": 85}
+}
